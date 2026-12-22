@@ -1,0 +1,14 @@
+STRING_version,Sources,Count
+consensus_2plus,PharmMapper;TargetNet,1
+consensus_2plus,SuperPred;SwissTargetPrediction,15
+consensus_2plus,SuperPred;SwissTargetPrediction;TargetNet,2
+consensus_2plus,SuperPred;TargetNet,12
+consensus_2plus,SwissTargetPrediction;TargetNet,12
+all_high_confidence,PharmMapper,2
+all_high_confidence,PharmMapper;TargetNet,1
+all_high_confidence,SuperPred,10
+all_high_confidence,SuperPred;SwissTargetPrediction,15
+all_high_confidence,SuperPred;SwissTargetPrediction;TargetNet,2
+all_high_confidence,SuperPred;TargetNet,12
+all_high_confidence,SwissTargetPrediction;TargetNet,12
+all_high_confidence,TargetNet,24

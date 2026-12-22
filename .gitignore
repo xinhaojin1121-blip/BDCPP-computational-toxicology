@@ -1,0 +1,15 @@
+# Secrets & tokens
+*token*
+*password*
+*askpass*
+.env
+
+# macOS junk
+.DS_Store
+._*
+
+# Large MD binary trajectories (archive separately if needed)
+*.xtc
+*.trr
+*.cpt
+*.edr

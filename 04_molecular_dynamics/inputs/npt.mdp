@@ -1,0 +1,22 @@
+; NPT Equilibration - Fixed
+integrator  = md
+nsteps       = 50000
+dt          = 0.002
+constraint-algorithm = lincs
+constraints = h-bonds
+continuation = yes
+ns-type     = grid
+coulombtype = PME
+rcoulomb    = 1.0
+rvdw        = 1.0
+tcoupl      = V-rescale
+tc-grps     = Protein Non-Protein
+tau-t       = 0.1 0.1
+ref-t       = 300 300
+; Use Berendsen for equilibration (more stable)
+pcoupl      = Berendsen
+pcoupltype  = isotropic
+tau-p       = 2.0
+ref-p       = 1.0
+compressibility = 4.5e-5
+gen-vel     = no

@@ -1,0 +1,267 @@
+Gene,UniProt,Source_Count,Sources,SuperPred,SuperPred_score,SwissTargetPrediction,SwissTargetPrediction_score,TargetNet,TargetNet_score,PharmMapper,PharmMapper_NormFit,CTD_supported,STRING_version,Raw_Target_Names
+CES1,P23141,3,SuperPred;SwissTargetPrediction;TargetNet,Yes,0.7020000000000001,Yes,0.0,Yes,1.0,No,,No,consensus_2plus;all_high_confidence,Acyl coenzyme A:cholesterol acyltransferase; Liver carboxylesterase 1
+GPR35,Q9HC97,3,SuperPred;SwissTargetPrediction;TargetNet,Yes,0.8134999999999999,Yes,0.0,Yes,0.982,No,,No,consensus_2plus;all_high_confidence,G-protein coupled receptor 35
+ADORA1,P30542,2,SuperPred;SwissTargetPrediction,Yes,0.6478,Yes,0.0,No,,No,,No,consensus_2plus;all_high_confidence,Adenosine A1 receptor
+ADORA2A,P29274,2,SuperPred;SwissTargetPrediction,Yes,0.6139,Yes,0.0,No,,No,,No,consensus_2plus;all_high_confidence,Adenosine A2a receptor
+AKR1B1,P15121,2,SuperPred;SwissTargetPrediction,Yes,0.5058,Yes,0.0,No,,No,,No,consensus_2plus;all_high_confidence,Aldose reductase
+ALOX15,P16050,2,SwissTargetPrediction;TargetNet,No,,Yes,0.0,Yes,0.999,No,,No,consensus_2plus;all_high_confidence,Arachidonate 15-lipoxygenase
+ALPL,P05186,2,SwissTargetPrediction;TargetNet,No,,Yes,0.0,Yes,1.0,No,,No,consensus_2plus;all_high_confidence,"Alkaline phosphatase tissue-nonspecific; Alkaline phosphatase, tissue-nonspecific isozyme"
+ANPEP,P15144,2,SuperPred;TargetNet,Yes,0.6643000000000001,No,,Yes,1.0,No,,No,consensus_2plus;all_high_confidence,Aminopeptidase N
+AURKB,Q96GD4,2,SuperPred;SwissTargetPrediction,Yes,0.512,Yes,0.0,No,,No,,No,consensus_2plus;all_high_confidence,Aurora kinase B/Inner centromere protein; Serine/threonine-protein kinase Aurora-B
+CA1,P00915,2,SwissTargetPrediction;TargetNet,No,,Yes,0.0428942118511,Yes,0.979,No,,No,consensus_2plus;all_high_confidence,Carbonic anhydrase 1; Carbonic anhydrase I
+CA12,O43570,2,SwissTargetPrediction;TargetNet,No,,Yes,0.0428942118511,Yes,1.0,No,,No,consensus_2plus;all_high_confidence,Carbonic anhydrase 12; Carbonic anhydrase XII
+CA14,Q9ULX7,2,SwissTargetPrediction;TargetNet,No,,Yes,0.0,Yes,1.0,No,,No,consensus_2plus;all_high_confidence,Carbonic anhydrase 14; Carbonic anhydrase XIV
+CA2,P00918,2,SwissTargetPrediction;TargetNet,No,,Yes,0.0428942118511,Yes,0.947,No,,No,consensus_2plus;all_high_confidence,Carbonic anhydrase 2; Carbonic anhydrase II
+CA7,P43166,2,SwissTargetPrediction;TargetNet,No,,Yes,0.0,Yes,1.0,No,,No,consensus_2plus;all_high_confidence,Carbonic anhydrase 7; Carbonic anhydrase VII
+CA9,Q16790,2,SwissTargetPrediction;TargetNet,No,,Yes,0.0428942118511,Yes,1.0,No,,No,consensus_2plus;all_high_confidence,Carbonic anhydrase 9; Carbonic anhydrase IX
+CACNA1H,O95180,2,SuperPred;TargetNet,Yes,0.5379999999999999,No,,Yes,0.747,No,,No,consensus_2plus;all_high_confidence,Voltage-dependent T-type calcium channel subunit alpha-1H; Voltage-gated T-type calcium channel alpha-1H subunit
+CCR1,P32246,2,SuperPred;SwissTargetPrediction,Yes,0.5639,Yes,0.0,No,,No,,No,consensus_2plus;all_high_confidence,C-C chemokine receptor type 1
+CDC25B,P30305,2,SwissTargetPrediction;TargetNet,No,,Yes,0.0,Yes,1.0,No,,No,consensus_2plus;all_high_confidence,Dual specificity phosphatase Cdc25B; M-phase inducer phosphatase 2
+CES2,O00748,2,SwissTargetPrediction;TargetNet,No,,Yes,0.0,Yes,1.0,No,,No,consensus_2plus;all_high_confidence,Carboxylesterase 2; Cocaine esterase
+DPP7,Q9UHL4,2,SuperPred;TargetNet,Yes,0.5829,No,,Yes,0.811,No,,No,consensus_2plus;all_high_confidence,Dipeptidyl peptidase 2; Dipeptidyl peptidase II
+DPP8,Q6V1X1,2,SuperPred;TargetNet,Yes,0.6701,No,,Yes,0.951,No,,No,consensus_2plus;all_high_confidence,Dipeptidyl peptidase 8; Dipeptidyl peptidase VIII
+DUSP3,P51452,2,SuperPred;TargetNet,Yes,0.575,No,,Yes,0.995,No,,No,consensus_2plus;all_high_confidence,Dual specificity protein phosphatase 3
+FBP1,P09467,2,SuperPred;SwissTargetPrediction,Yes,0.6386999999999999,Yes,0.0,No,,No,,No,consensus_2plus;all_high_confidence,"Fructose-1,6-bisphosphatase"
+FOLH1,Q04609,2,PharmMapper;TargetNet,No,,No,,Yes,1.0,Yes,0.8766,No,consensus_2plus;all_high_confidence,Glutamate carboxypeptidase 2
+GRIA2,P42262,2,SuperPred;TargetNet,Yes,0.7631,No,,Yes,0.711,No,,No,consensus_2plus;all_high_confidence,"Glutamate receptor 2; Glutamate receptor ionotropic, AMPA 2"
+HDAC6,Q9UBN7,2,SwissTargetPrediction;TargetNet,No,,Yes,0.0,Yes,0.549,No,,No,consensus_2plus;all_high_confidence,Histone deacetylase 6
+IDO1,P14902,2,SuperPred;SwissTargetPrediction,Yes,0.6474,Yes,0.0,No,,No,,No,consensus_2plus;all_high_confidence,"Indoleamine 2,3-dioxygenase"
+MCL1,Q07820,2,SwissTargetPrediction;TargetNet,No,,Yes,0.0,Yes,0.843,No,,No,consensus_2plus;all_high_confidence,Induced myeloid leukemia cell differentiation protein Mcl-1
+MIF,P14174,2,SuperPred;TargetNet,Yes,0.6331,No,,Yes,1.0,No,,No,consensus_2plus;all_high_confidence,Macrophage migration inhibitory factor
+MME,P08473,2,SuperPred;SwissTargetPrediction,Yes,0.5506,Yes,0.0,No,,No,,No,consensus_2plus;all_high_confidence,Neprilysin; Neprilysin   (by homology)
+PIK3CD,O00329,2,SuperPred;SwissTargetPrediction,Yes,0.5896,Yes,0.0,No,,No,,No,consensus_2plus;all_high_confidence,PI3-kinase p110-delta subunit
+PIK3CG,P48736,2,SuperPred;SwissTargetPrediction,Yes,0.6148,Yes,0.0,No,,No,,No,consensus_2plus;all_high_confidence,PI3-kinase p110-gamma subunit
+PLAU,P00749,2,SuperPred;SwissTargetPrediction,Yes,0.5303,Yes,0.0,No,,No,,No,consensus_2plus;all_high_confidence,Urokinase-type plasminogen activator
+PLK1,P53350,2,SuperPred;SwissTargetPrediction,Yes,0.6897,Yes,0.0,No,,No,,No,consensus_2plus;all_high_confidence,Serine/threonine-protein kinase PLK1
+PTPN1,P18031,2,SuperPred;SwissTargetPrediction,Yes,0.8573000000000001,Yes,0.0,No,,No,,No,consensus_2plus;all_high_confidence,Protein-tyrosine phosphatase 1B
+S1PR1,P21453,2,SuperPred;TargetNet,Yes,0.5078,No,,Yes,0.964,No,,No,consensus_2plus;all_high_confidence,Sphingosine 1-phosphate receptor 1; Sphingosine 1-phosphate receptor Edg-1
+S1PR2,O95136,2,SuperPred;TargetNet,Yes,0.7555,No,,Yes,1.0,No,,No,consensus_2plus;all_high_confidence,Sphingosine 1-phosphate receptor 2; Sphingosine 1-phosphate receptor Edg-5
+S1PR3,Q99500,2,SuperPred;TargetNet,Yes,0.8992,No,,Yes,1.0,No,,No,consensus_2plus;all_high_confidence,Sphingosine 1-phosphate receptor 3; Sphingosine 1-phosphate receptor Edg-3
+S1PR4,O95977,2,SuperPred;TargetNet,Yes,0.8358,No,,Yes,1.0,No,,No,consensus_2plus;all_high_confidence,Sphingosine 1-phosphate receptor 4; Sphingosine 1-phosphate receptor Edg-6
+S1PR5,Q9H228,2,SuperPred;TargetNet,Yes,0.6654000000000001,No,,Yes,1.0,No,,No,consensus_2plus;all_high_confidence,Sphingosine 1-phosphate receptor 5; Sphingosine 1-phosphate receptor Edg-8
+TYMP,P19971,2,SuperPred;SwissTargetPrediction,Yes,0.7417,Yes,0.0,No,,No,,No,consensus_2plus;all_high_confidence,Thymidine phosphorylase
+XDH,P47989,2,SuperPred;SwissTargetPrediction,Yes,0.5617,Yes,0.0,No,,No,,No,consensus_2plus;all_high_confidence,Xanthine dehydrogenase
+ACADS,P16219,1,PharmMapper,No,,No,,No,,Yes,0.5368,No,,"Short-chain specific acyl-CoA dehydrogenase, mitochondrial"
+ACADVL,P49748,1,PharmMapper,No,,No,,No,,Yes,0.9171,No,all_high_confidence,"Very long-chain specific acyl-CoA dehydrogenase, mitochondrial"
+ACBD6,Q9BR61,1,PharmMapper,No,,No,,No,,Yes,0.7118,No,,Acyl-CoA-binding domain-containing protein 6
+ACBD7,Q8N6N7,1,PharmMapper,No,,No,,No,,Yes,0.6674,No,,Acyl-CoA-binding domain-containing protein 7
+ACE,P12821,1,SwissTargetPrediction,No,,Yes,0.0,No,,No,,No,,Angiotensin-converting enzyme   (by homology)
+ACHE,P22303,1,TargetNet,No,,No,,Yes,1.0,No,,No,all_high_confidence,Acetylcholinesterase
+ADAM10,O14672,1,SuperPred,Yes,0.5405,No,,No,,No,,No,,ADAM10
+ADAMTS5,Q9UNA0,1,SwissTargetPrediction,No,,Yes,0.0,No,,No,,No,,ADAMTS5
+ADORA2B,P29275,1,SuperPred,Yes,0.5995,No,,No,,No,,No,,Adenosine A2b receptor
+ADRA1D,P25100,1,SwissTargetPrediction,No,,Yes,0.0,No,,No,,No,,Alpha-1d adrenergic receptor
+ADRA2B,P18089,1,TargetNet,No,,No,,Yes,0.818,No,,No,,Alpha-2B adrenergic receptor
+AHR,P35869,1,TargetNet,No,,No,,Yes,0.964,No,,No,all_high_confidence,Aryl hydrocarbon receptor
+ALK,Q9UM73,1,SuperPred,Yes,0.5788,No,,No,,No,,No,,ALK tyrosine kinase receptor
+ALOX5,P09917,1,SwissTargetPrediction,No,,Yes,0.0,No,,No,,No,,Arachidonate 5-lipoxygenase
+AMD1,P17707,1,PharmMapper,No,,No,,No,,Yes,0.8035,No,,S-adenosylmethionine decarboxylase proenzyme
+AOC3,Q16853,1,SuperPred,Yes,0.7151000000000001,No,,No,,No,,No,all_high_confidence,"Amine oxidase, copper containing"
+APEX1,P27695,1,SuperPred,Yes,0.6901,No,,No,,No,,No,,DNA-(apurinic or apyrimidinic site) lyase
+APOBEC3A,P31941,1,TargetNet,No,,No,,Yes,1.0,No,,No,all_high_confidence,DNA dC->dU-editing enzyme APOBEC-3A
+APOBEC3G,Q9HC16,1,TargetNet,No,,No,,Yes,0.996,No,,No,all_high_confidence,DNA dC->dU-editing enzyme APOBEC-3G
+AR,P10275,1,TargetNet,No,,No,,Yes,0.001,No,,No,,Androgen receptor
+ARHGAP11A,Q6P4F7,1,PharmMapper,No,,No,,No,,Yes,0.5569,No,,Rho GTPase-activating protein 11A
+ATG4B,Q9Y4P1,1,SuperPred,Yes,0.5352,No,,No,,No,,No,,Cysteine protease ATG4B
+BCL2A1,Q16548,1,TargetNet,No,,No,,Yes,0.999,No,,No,all_high_confidence,Bcl-2-related protein A1
+BLVRA,P53004,1,PharmMapper,No,,No,,No,,Yes,0.649,No,,Biliverdin reductase A
+BRD7,Q9NPI1,1,PharmMapper,No,,No,,No,,Yes,0.692,No,,Bromodomain-containing protein 7
+BRSK2,Q8IWQ3,1,SwissTargetPrediction,No,,Yes,0.0,No,,No,,No,,BR serine/threonine-protein kinase 2
+C5AR1,P21730,1,SuperPred,Yes,0.6376,No,,No,,No,,No,,C5a anaphylatoxin chemotactic receptor
+CA13,Q8N1Q1,1,TargetNet,No,,No,,Yes,0.998,No,,No,all_high_confidence,Carbonic anhydrase 13
+CA3,P07451,1,SuperPred,Yes,0.6101,No,,No,,No,,No,,Carbonic anhydrase III
+CA4,P22748,1,TargetNet,No,,No,,Yes,1.0,No,,No,all_high_confidence,Carbonic anhydrase 4
+CA5A,P35218,1,TargetNet,No,,No,,Yes,1.0,No,,No,all_high_confidence,Carbonic anhydrase 5A mitochondrial
+CA5B,Q9Y2D0,1,TargetNet,No,,No,,Yes,1.0,No,,No,all_high_confidence,Carbonic anhydrase 5B mitochondrial
+CA6,P23280,1,TargetNet,No,,No,,Yes,1.0,No,,No,all_high_confidence,Carbonic anhydrase 6
+CACNA1B,Q00975,1,SuperPred,Yes,0.5162,No,,No,,No,,No,,Voltage-gated N-type calcium channel alpha-1B subunit
+CALML3,P27482,1,PharmMapper,No,,No,,No,,Yes,0.7198,No,,Calmodulin-like protein 3
+CAPN1,P07384,1,SuperPred,Yes,0.5847,No,,No,,No,,No,,Calpain 1
+CASP3,P42574,1,SwissTargetPrediction,No,,Yes,0.0,No,,No,,No,,Caspase-3
+CASP6,P55212,1,SuperPred,Yes,0.6103999999999999,No,,No,,No,,No,,Caspase-6
+CASP9,P55211,1,TargetNet,No,,No,,Yes,0.998,No,,No,all_high_confidence,Caspase-9
+CCR2,P41597,1,SwissTargetPrediction,No,,Yes,0.0,No,,No,,No,,C-C chemokine receptor type 2
+CCR4,P51679,1,SwissTargetPrediction,No,,Yes,0.0,No,,No,,No,,C-C chemokine receptor type 4
+CDC25C,P30307,1,SuperPred,Yes,0.6062,No,,No,,No,,No,,Dual specificity phosphatase Cdc25C
+CDC7,O00311,1,SwissTargetPrediction,No,,Yes,0.0,No,,No,,No,,CDC7/DBF4 (Cell division cycle 7-related protein kinase/Activator of S phase kinase)
+CDK5,Q00535,1,SuperPred,Yes,0.6788,No,,No,,No,,No,,Cyclin-dependent kinase 5/CDK5 activator 1
+CHEK1,O14757,1,SwissTargetPrediction,No,,Yes,0.0,No,,No,,No,,Serine/threonine-protein kinase Chk1
+CHRM1,P11229,1,SwissTargetPrediction,No,,Yes,0.0,No,,No,,No,,Muscarinic acetylcholine receptor M1
+CHRM4,P08173,1,TargetNet,No,,No,,Yes,1.0,No,,No,all_high_confidence,Muscarinic acetylcholine receptor M4
+CHRM5,P08912,1,TargetNet,No,,No,,Yes,0.908,No,,No,,Muscarinic acetylcholine receptor M5
+CHRNA4,P43681,1,TargetNet,No,,No,,Yes,0.999,No,,No,all_high_confidence,Neuronal acetylcholine receptor subunit alpha-4
+CHRNA7,P36544,1,SwissTargetPrediction,No,,Yes,0.0,No,,No,,No,,Neuronal acetylcholine receptor protein alpha-7 subunit
+CHRNB4,P30926,1,SuperPred,Yes,0.6801999999999999,No,,No,,No,,No,,Neuronal acetylcholine receptor; alpha4/beta4
+CLK4,Q9HAZ1,1,SuperPred,Yes,0.7643000000000001,No,,No,,No,,No,all_high_confidence,Dual specificity protein kinase CLK4
+CSNK1D,P48730,1,SwissTargetPrediction,No,,Yes,0.0,No,,No,,No,,Casein kinase I delta
+CTDSP1,Q9GZU7,1,TargetNet,No,,No,,Yes,0.636,No,,No,,Carboxy-terminal domain RNA polymerase II phosphatase 1
+CTRC,Q99895,1,SwissTargetPrediction,No,,Yes,0.0,No,,No,,No,,Chymotrypsin C
+CTSD,P07339,1,SuperPred,Yes,0.7231000000000001,No,,No,,No,,No,all_high_confidence,Cathepsin D
+CXCR2,P25025,1,SwissTargetPrediction,No,,Yes,0.0,No,,No,,No,,Interleukin-8 receptor B
+CYP19A1,P11511,1,TargetNet,No,,No,,Yes,0.9,No,,No,,Aromatase
+CYP2A6,P11509,1,SuperPred,Yes,0.6299,No,,No,,No,,No,,Cytochrome P450 2A6
+CYP3A4,P08684,1,SuperPred,Yes,0.6461,No,,No,,No,,No,,Cytochrome P450 3A4
+DAO,P14920,1,SwissTargetPrediction,No,,Yes,0.0,No,,No,,No,,D-amino-acid oxidase
+DPP9,Q86TI2,1,SuperPred,Yes,0.8556999999999999,No,,No,,No,,No,all_high_confidence,Dipeptidyl peptidase IX
+DRAP1,Q14919,1,PharmMapper,No,,No,,No,,Yes,0.644,No,,Dr1-associated corepressor
+DUT,P33316,1,SuperPred,Yes,0.5546,No,,No,,No,,No,,dUTP pyrophosphatase
+DYRK3,O43781,1,SwissTargetPrediction,No,,Yes,0.0,No,,No,,No,,Dual-specificity tyrosine-phosphorylation regulated kinase 3
+ECH1,Q13011,1,PharmMapper,No,,No,,No,,Yes,0.7424,No,,"Delta(3,5)-Delta(2,4)-dienoyl-CoA isomerase, mitochondrial"
+EDNRA,P25101,1,SwissTargetPrediction,No,,Yes,0.0,No,,No,,No,,Endothelin receptor ET-A
+EDNRB,P24530,1,SwissTargetPrediction,No,,Yes,0.0,No,,No,,No,,Endothelin receptor ET-B
+EGFR,P00533,1,SwissTargetPrediction,No,,Yes,0.0,No,,No,,No,,Epidermal growth factor receptor erbB1
+EIF2AK2,P19525,1,SwissTargetPrediction,No,,Yes,0.0,No,,No,,No,,"Interferon-induced, double-stranded RNA-activated protein kinase"
+ENPP2,Q13822,1,SuperPred,Yes,0.5782,No,,No,,No,,No,,Autotaxin
+EPHX1,P07099,1,SwissTargetPrediction,No,,Yes,0.0,No,,No,,No,,Epoxide hydrolase 1
+ERBB2,P04626,1,SwissTargetPrediction,No,,Yes,0.0,No,,No,,No,,Receptor protein-tyrosine kinase erbB-2
+ESR1,P03372,1,TargetNet,No,,No,,Yes,0.003,No,,No,,Estrogen receptor
+ESR2,Q92731,1,SwissTargetPrediction,No,,Yes,0.0,No,,No,,No,,Estrogen receptor beta
+F13A1,P00488,1,SwissTargetPrediction,No,,Yes,0.0,No,,No,,No,,Coagulation factor XIII
+FDPS,P14324,1,TargetNet,No,,No,,Yes,1.0,No,,No,all_high_confidence,Farnesyl pyrophosphate synthase
+FLT1,P17948,1,SuperPred,Yes,0.5329,No,,No,,No,,No,,Vascular endothelial growth factor receptor 1
+FPR1,P21462,1,SuperPred,Yes,0.6219,No,,No,,No,,No,,Formyl peptide receptor 1
+FPR2,P25090,1,SuperPred,Yes,0.5942000000000001,No,,No,,No,,No,,Lipoxin A4 receptor
+FUT8,Q9BYC5,1,PharmMapper,No,,No,,No,,Yes,0.7202,No,,"Alpha-(1,6)-fucosyltransferase"
+GCDH,Q92947,1,PharmMapper,No,,No,,No,,Yes,0.5338,No,,"Glutaryl-CoA dehydrogenase, mitochondrial"
+GLRA1,P23415,1,SuperPred,Yes,0.5700999999999999,No,,No,,No,,No,,Glycine receptor subunit alpha-1
+GPR17,Q13304,1,SuperPred,Yes,0.5568,No,,No,,No,,No,,Uracil nucleotide/cysteinyl leukotriene receptor
+GRB2,P62993,1,SuperPred,Yes,0.6309,No,,No,,No,,No,,Growth factor receptor-bound protein 2
+GRIN1,Q05586,1,SuperPred,Yes,0.6168,No,,No,,No,,No,,Glutamate NMDA receptor; GRIN1/GRIN2B
+GRK6,P43250,1,SwissTargetPrediction,No,,Yes,0.0,No,,No,,No,,G protein-coupled receptor kinase 6
+GRM2,Q14416,1,TargetNet,No,,No,,Yes,0.663,No,,No,,Metabotropic glutamate receptor 2
+GRM4,Q14833,1,TargetNet,No,,No,,Yes,1.0,No,,No,all_high_confidence,Metabotropic glutamate receptor 4
+GSK3B,P49841,1,SwissTargetPrediction,No,,Yes,0.0,No,,No,,No,,Glycogen synthase kinase-3 beta
+GSTP1,P09211,1,SuperPred,Yes,0.5403,No,,No,,No,,No,,Glutathione S-transferase Pi
+GUSB,P08236,1,SuperPred,Yes,0.5786,No,,No,,No,,No,,Beta-glucuronidase
+HCAR2,Q8TDS4,1,TargetNet,No,,No,,Yes,0.532,No,,No,,Hydroxycarboxylic acid receptor 2
+HDAC1,Q13547,1,SwissTargetPrediction,No,,Yes,0.0,No,,No,,No,,Histone deacetylase 1
+HDAC2,Q92769,1,TargetNet,No,,No,,Yes,0.521,No,,No,,Histone deacetylase 2
+HDAC4,P56524,1,TargetNet,No,,No,,Yes,0.922,No,,No,,Histone deacetylase 4
+HDLBP,Q00341,1,PharmMapper,No,,No,,No,,Yes,0.8135,No,,Vigilin
+HMOX1,P09601,1,SwissTargetPrediction,No,,Yes,0.0,No,,No,,No,,Heme oxygenase 1   (by homology)
+HPGD,P15428,1,SuperPred,Yes,0.5414,No,,No,,No,,No,,15-hydroxyprostaglandin dehydrogenase [NAD+]
+HSD11B1,P28845,1,SwissTargetPrediction,No,,Yes,0.0,No,,No,,No,,11-beta-hydroxysteroid dehydrogenase 1
+HSD17B10,Q99714,1,SuperPred,Yes,0.8120999999999999,No,,No,,No,,No,all_high_confidence,Endoplasmic reticulum-associated amyloid beta-peptide-binding protein
+HSP90AB1,P08238,1,SuperPred,Yes,0.6973,No,,No,,No,,No,,Heat shock protein HSP 90-beta
+HTR1E,P28566,1,TargetNet,No,,No,,Yes,0.984,No,,No,all_high_confidence,5-hydroxytryptamine receptor 1E
+HTR2A,P28223,1,SuperPred,Yes,0.5281,No,,No,,No,,No,,Serotonin 2a (5-HT2a) receptor
+HTR2C,P28335,1,SuperPred,Yes,0.5271,No,,No,,No,,No,,Serotonin 2c (5-HT2c) receptor
+IGF1R,P08069,1,SwissTargetPrediction,No,,Yes,0.0,No,,No,,No,,Insulin-like growth factor I receptor
+IMPDH2,P12268,1,SwissTargetPrediction,No,,Yes,0.0,No,,No,,No,,Inosine-5'-monophosphate dehydrogenase 2
+ITGB3,P05106,1,SuperPred,Yes,0.5284,No,,No,,No,,No,,Integrin alpha-V/beta-3
+KCNA1,Q09470,1,SwissTargetPrediction,No,,Yes,0.0,No,,No,,No,,Voltage-gated potassium channel subunit Kv1.1
+KCNA4,P22459,1,SwissTargetPrediction,No,,Yes,0.0,No,,No,,No,,Voltage-gated potassium channel subunit Kv1.4
+KDR,P35968,1,SuperPred,Yes,0.5684,No,,No,,No,,No,,Vascular endothelial growth factor receptor 2
+KLF5,Q13887,1,SuperPred,Yes,0.6236,No,,No,,No,,No,,Kruppel-like factor 5
+KMO,O15229,1,SwissTargetPrediction,No,,Yes,0.0,No,,No,,No,,Kynurenine 3-monooxygenase
+LCK,P06239,1,SwissTargetPrediction,No,,Yes,0.0,No,,No,,No,,Tyrosine-protein kinase LCK   (by homology)
+LGALS3,P17931,1,SuperPred,Yes,0.5710000000000001,No,,No,,No,,No,,Galectin-3
+LIPE,Q05469,1,TargetNet,No,,No,,Yes,0.996,No,,No,all_high_confidence,Hormone-sensitive lipase
+MAGEA4,P43358,1,PharmMapper,No,,No,,No,,Yes,0.7408,No,,Melanoma-associated antigen 4
+MAP3K5,Q99683,1,SuperPred,Yes,0.5564,No,,No,,No,,No,,Mitogen-activated protein kinase kinase kinase 5
+MAPK10,P53779,1,SwissTargetPrediction,No,,Yes,0.0,No,,No,,No,,c-Jun N-terminal kinase 3
+MAPK9,P45984,1,SwissTargetPrediction,No,,Yes,0.0,No,,No,,No,,c-Jun N-terminal kinase 2
+MEF2A,Q02078,1,PharmMapper,No,,No,,No,,Yes,0.6617,No,,Myocyte-specific enhancer factor 2A
+MELK,Q14680,1,SuperPred,Yes,0.5875,No,,No,,No,,No,,Maternal embryonic leucine zipper kinase
+MGLL,Q99685,1,TargetNet,No,,No,,Yes,1.0,No,,No,all_high_confidence,Monoglyceride lipase
+MGMT,P16455,1,SwissTargetPrediction,No,,Yes,0.0,No,,No,,No,,6-O-methylguanine-DNA methyltransferase
+MKNK1,Q9BUB5,1,SwissTargetPrediction,No,,Yes,0.0,No,,No,,No,,MAP kinase-interacting serine/threonine-protein kinase MNK1
+MKNK2,Q9HBH9,1,SwissTargetPrediction,No,,Yes,0.0,No,,No,,No,,MAP kinase signal-integrating kinase 2
+MMAB,Q96EY8,1,PharmMapper,No,,No,,No,,Yes,0.8328,No,,"Cob(I)yrinic acid a,c-diamide adenosyltransferase, mitochondrial"
+MMP1,P03956,1,SwissTargetPrediction,No,,Yes,0.0,No,,No,,No,,Matrix metalloproteinase 1
+MMP2,P08253,1,SwissTargetPrediction,No,,Yes,0.0,No,,No,,No,,Matrix metalloproteinase 2
+MMP7,P09237,1,SuperPred,Yes,0.5453,No,,No,,No,,No,,Matrix metalloproteinase 7
+MMP9,P14780,1,SwissTargetPrediction,No,,Yes,0.0,No,,No,,No,,Matrix metalloproteinase 9
+MPO,P05164,1,SwissTargetPrediction,No,,Yes,0.0,No,,No,,No,,Myeloperoxidase
+MTOR,P42345,1,SuperPred,Yes,0.5845,No,,No,,No,,No,,Serine/threonine-protein kinase mTOR
+MTRR,Q9UBK8,1,PharmMapper,No,,No,,No,,Yes,0.7189,No,,"Methionine synthase reductase, mitochondrial"
+NAMPT,P43490,1,SuperPred,Yes,0.5108,No,,No,,No,,No,,Nicotinamide phosphoribosyltransferase
+NFE2L2,Q16236,1,SuperPred,Yes,0.6564,No,,No,,No,,No,,Nuclear factor erythroid 2-related factor 2
+NFKB1,P19838,1,SuperPred,Yes,0.8759,No,,No,,No,,No,all_high_confidence,Nuclear factor NF-kappa-B p105 subunit
+NFKBIA,P25963,1,SwissTargetPrediction,No,,Yes,0.0,No,,No,,No,,NF-kappaB inhibitor alpha
+NISCH,Q9Y2I1,1,SwissTargetPrediction,No,,Yes,0.0,No,,No,,No,,Nischarin
+NOS1,P29475,1,TargetNet,No,,No,,Yes,0.821,No,,No,,Nitric oxide synthase brain
+NOS3,P29474,1,TargetNet,No,,No,,Yes,1.0,No,,No,all_high_confidence,Nitric oxide synthase endothelial
+NPC1,O15118,1,SuperPred,Yes,0.7123,No,,No,,No,,No,all_high_confidence,Niemann-Pick C1 protein
+NR1D2,Q14995,1,PharmMapper,No,,No,,No,,Yes,0.577,No,,Nuclear receptor subfamily 1 group D member 2
+NR1H3,Q13133,1,SuperPred,Yes,0.5092,No,,No,,No,,No,,LXR-alpha
+NR1I2,O75469,1,SuperPred,Yes,0.7862,No,,No,,No,,No,all_high_confidence,Pregnane X receptor
+NR2E3,Q9Y5X4,1,TargetNet,No,,No,,Yes,0.808,No,,No,,Photoreceptor-specific nuclear receptor
+NR2F2,P24468,1,TargetNet,No,,No,,Yes,0.988,No,,No,all_high_confidence,COUP transcription factor 2
+NT5E,P21589,1,SuperPred,Yes,0.6759999999999999,No,,No,,No,,No,,5'-nucleotidase
+NTRK3,Q16288,1,SuperPred,Yes,0.5854,No,,No,,No,,No,,NT-3 growth factor receptor
+NTSR2,O95665,1,SuperPred,Yes,0.5375,No,,No,,No,,No,,Neurotensin receptor 2
+OGA,O60502,1,SwissTargetPrediction,No,,Yes,0.0,No,,No,,No,,Bifunctional protein NCOAT
+P2RX4,Q99571,1,SuperPred,Yes,0.5566,No,,No,,No,,No,,P2X purinoceptor 4
+P2RX7,Q99572,1,SuperPred,Yes,0.5295000000000001,No,,No,,No,,No,,P2X purinoceptor 7
+P2RY1,P47900,1,TargetNet,No,,No,,Yes,0.996,No,,No,all_high_confidence,P2Y purinoceptor 1
+P2RY2,P41231,1,SuperPred,Yes,0.6344,No,,No,,No,,No,,Purinergic receptor P2Y2
+PDE4B,Q07343,1,SuperPred,Yes,0.5347999999999999,No,,No,,No,,No,,Phosphodiesterase 4B
+PDE4D,Q08499,1,SwissTargetPrediction,No,,Yes,0.0,No,,No,,No,,Phosphodiesterase 4D
+PDE5A,O76074,1,SwissTargetPrediction,No,,Yes,0.0,No,,No,,No,,Phosphodiesterase 5A
+PDGFRA,P16234,1,SuperPred,Yes,0.706,No,,No,,No,,No,all_high_confidence,Platelet-derived growth factor receptor alpha
+PDGFRB,P09619,1,SuperPred,Yes,0.6334000000000001,No,,No,,No,,No,,Platelet-derived growth factor receptor
+PFKFB3,Q16875,1,SwissTargetPrediction,No,,Yes,0.0,No,,No,,No,,"6-phosphofructo-2-kinase/fructose-2,6-bisphosphatase 3"
+PFKFB4,Q16877,1,SwissTargetPrediction,No,,Yes,0.0,No,,No,,No,,"6-phosphofructo-2-kinase/fructose-2,6-bisphosphatase 4"
+PIK3CB,P42338,1,SuperPred,Yes,0.6756,No,,No,,No,,No,,PI3-kinase p110-beta subunit
+PIK3R1,P27986,1,SuperPred,Yes,0.6826000000000001,No,,No,,No,,No,,PI3-kinase p110-alpha/p85-alpha
+PIM1,P11309,1,SwissTargetPrediction,No,,Yes,0.0,No,,No,,No,,Serine/threonine-protein kinase PIM1
+PIN1,Q13526,1,SuperPred,Yes,0.5766,No,,No,,No,,No,,Peptidyl-prolyl cis-trans isomerase NIMA-interacting 1
+PLAA,Q9Y263,1,SwissTargetPrediction,No,,Yes,0.0,No,,No,,No,,Phospholipase A-2-activating protein
+PNMT,P11086,1,TargetNet,No,,No,,Yes,0.565,No,,No,,Phenylethanolamine N-methyltransferase
+PPARA,Q07869,1,SwissTargetPrediction,No,,Yes,0.0,No,,No,,No,,Peroxisome proliferator-activated receptor alpha
+PRCP,P42785,1,SuperPred,Yes,0.6027,No,,No,,No,,No,,Lysosomal Pro-X carboxypeptidase
+PRKACA,P17612,1,SuperPred,Yes,0.5489999999999999,No,,No,,No,,No,,cAMP-dependent protein kinase alpha-catalytic subunit
+PRKDC,P78527,1,SwissTargetPrediction,No,,Yes,0.0,No,,No,,No,,DNA-dependent protein kinase
+PRPS1,P60891,1,PharmMapper,No,,No,,No,,Yes,0.5465,No,,Ribose-phosphate pyrophosphokinase 1
+PRSS2,P07478,1,TargetNet,No,,No,,Yes,0.88,No,,No,,Trypsin-2
+PSMB1,P20618,1,SuperPred,Yes,0.5802,No,,No,,No,,No,,Proteasome component C5
+PTGDR2,Q9Y5Y4,1,SwissTargetPrediction,No,,Yes,0.0,No,,No,,No,,G protein-coupled receptor 44
+PTGER1,P34995,1,SuperPred,Yes,0.5752,No,,No,,No,,No,,Prostanoid EP1 receptor
+PTGS1,P23219,1,SwissTargetPrediction,No,,Yes,0.0,No,,No,,No,,Cyclooxygenase-1
+PTGS2,P35354,1,SwissTargetPrediction,No,,Yes,0.0,No,,No,,No,,Cyclooxygenase-2
+PTK2B,Q14289,1,SwissTargetPrediction,No,,Yes,0.0,No,,No,,No,,Protein tyrosine kinase 2 beta
+PTPN2,P17706,1,SuperPred,Yes,0.555,No,,No,,No,,No,,T-cell protein-tyrosine phosphatase
+PTPRC,P08575,1,TargetNet,No,,No,,Yes,0.851,No,,No,,Receptor-type tyrosine-protein phosphatase C
+PTPRN,Q16849,1,PharmMapper,No,,No,,No,,Yes,0.8629,No,,Receptor-type tyrosine-protein phosphatase-like N
+RAB9A,P51151,1,SuperPred,Yes,0.6613,No,,No,,No,,No,,Ras-related protein Rab-9A
+RANBP2,P49792,1,PharmMapper,No,,No,,No,,Yes,0.6573,No,,E3 SUMO-protein ligase RanBP2
+RELA,Q04206,1,SwissTargetPrediction,No,,Yes,0.0,No,,No,,No,,Nuclear factor NF-kappa-B p65 subunit
+REPS2,Q8NFH8,1,PharmMapper,No,,No,,No,,Yes,0.5979,No,,RalBP1-associated Eps domain-containing protein 2
+RIPK2,O43353,1,TargetNet,No,,No,,Yes,0.977,No,,No,all_high_confidence,Receptor-interacting serine/threonine-protein kinase 2
+RNF31,Q96EP0,1,PharmMapper,No,,No,,No,,Yes,0.9288,No,all_high_confidence,RING finger protein 31
+RORA,P35398,1,TargetNet,No,,No,,Yes,0.76,No,,No,,Nuclear receptor ROR-alpha
+RORB,Q92753,1,SuperPred,Yes,0.5454,No,,No,,No,,No,,Nuclear receptor ROR-beta
+RPS3,P23396,1,PharmMapper,No,,No,,No,,Yes,0.8594,No,,40S ribosomal protein S3
+RPS6KA5,O75582,1,SwissTargetPrediction,No,,Yes,0.0,No,,No,,No,,Ribosomal protein S6 kinase alpha 5
+RPSA,P08865,1,PharmMapper,No,,No,,No,,Yes,0.5383,No,,40S ribosomal protein SA
+RUVBL1,Q9Y265,1,PharmMapper,No,,No,,No,,Yes,0.6478,No,,RuvB-like 1
+RXFP1,Q9HBX9,1,SuperPred,Yes,0.5507,No,,No,,No,,No,,Relaxin receptor 1
+SCD,O00767,1,SuperPred,Yes,0.5015999999999999,No,,No,,No,,No,,Acyl-CoA desaturase
+SCN3A,Q9NY46,1,SuperPred,Yes,0.5964,No,,No,,No,,No,,Sodium channel protein type III alpha subunit
+SCN4A,P35499,1,SuperPred,Yes,0.5136,No,,No,,No,,No,,Sodium channel protein type IV alpha subunit
+SGK1,O00141,1,SwissTargetPrediction,No,,Yes,0.0,No,,No,,No,,Serine/threonine-protein kinase Sgk1
+SIRT1,Q96EB6,1,TargetNet,No,,No,,Yes,0.966,No,,No,all_high_confidence,NAD-dependent protein deacetylase sirtuin-1
+SLC11A2,P49281,1,SwissTargetPrediction,No,,Yes,0.0,No,,No,,No,,Natural resistance-associated macrophage protein 2
+SLC22A12,Q96S37,1,SwissTargetPrediction,No,,Yes,0.0,No,,No,,No,,Solute carrier family 22 member 12
+SLC40A1,Q9NP59,1,SuperPred,Yes,0.5871,No,,No,,No,,No,,Solute carrier family 40 member 1
+SLC6A4,P31645,1,SwissTargetPrediction,No,,Yes,0.0,No,,No,,No,,Serotonin transporter   (by homology)
+SLC6A5,Q9Y345,1,SuperPred,Yes,0.7293999999999999,No,,No,,No,,No,all_high_confidence,Glycine transporter 2
+SLC9A1,P19634,1,SwissTargetPrediction,No,,Yes,0.0,No,,No,,No,,Sodium/hydrogen exchanger 1
+SOAT1,P35610,1,SwissTargetPrediction,No,,Yes,0.0,No,,No,,No,,Acyl coenzyme A:cholesterol acyltransferase 1
+SOD2,P04179,1,PharmMapper,No,,No,,No,,Yes,0.5896,No,,"Superoxide dismutase [Mn], mitochondrial"
+STAP1,Q9ULZ2,1,PharmMapper,No,,No,,No,,Yes,0.5836,No,,Signal-transducing adaptor protein 1
+SUOX,P51687,1,PharmMapper,No,,No,,No,,Yes,0.5399,No,,"Sulfite oxidase, mitochondrial"
+TAOK1,Q7L7X3,1,SuperPred,Yes,0.5815,No,,No,,No,,No,,Serine/threonine-protein kinase TAO1
+TAOK3,Q9H2K8,1,SuperPred,Yes,0.5149,No,,No,,No,,No,,Serine/threonine-protein kinase TAO3
+TGM2,P21980,1,SwissTargetPrediction,No,,Yes,0.0,No,,No,,No,,Protein-glutamine gamma-glutamyltransferase
+THRA,P10827,1,SuperPred,Yes,0.5158,No,,No,,No,,No,,Thyroid hormone receptor alpha
+THRB,P10828,1,TargetNet,No,,No,,Yes,0.729,No,,No,,Thyroid hormone receptor beta
+TJP1,Q07157,1,PharmMapper,No,,No,,No,,Yes,0.5693,No,,Tight junction protein ZO-1
+TLR4,O00206,1,SuperPred,Yes,0.5879,No,,No,,No,,No,,Toll-like receptor 4
+TLR9,Q9NR96,1,TargetNet,No,,No,,Yes,1.0,No,,No,all_high_confidence,Toll-like receptor 9
+TOP1,P11387,1,SuperPred,Yes,0.5184000000000001,No,,No,,No,,No,,DNA topoisomerase I
+TPK1,Q9H3S4,1,PharmMapper,No,,No,,No,,Yes,0.5558,No,,Thiamin pyrophosphokinase 1
+TRIM24,O15164,1,SuperPred,Yes,0.6412,No,,No,,No,,No,,Transcription intermediary factor 1-alpha
+VCAM1,P19320,1,SwissTargetPrediction,No,,Yes,0.0,No,,No,,No,,Vascular cell adhesion protein 1
+WARS1,P23381,1,PharmMapper,No,,No,,No,,Yes,0.5187,No,,"Tryptophanyl-tRNA synthetase, cytoplasmic"

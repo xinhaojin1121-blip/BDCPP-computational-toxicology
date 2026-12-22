@@ -1,0 +1,36 @@
+Gene,Cancer,GWAS_ID,nSNPs_shared,Mean_F,Median_F,Min_F,Max_F,PP_H0,PP_H1,PP_H2,PP_H3,PP_H4,Coloc_Call
+MGLL,Ovarian cancer,ieu-a-1120,30,70.73,54.3,39.32,280.45,0.0,0.5997,0.0,0.0007,0.3996,No_Coloc
+MIF,Colorectal cancer,ieu-a-966,111,143.09,145.0,39.37,282.25,0.0,0.6823,0.0,0.0123,0.3054,No_Coloc
+NFKB1,Colorectal cancer,ieu-a-966,64,64.63,50.19,40.21,155.07,0.0,0.8144,0.0,0.0037,0.182,No_Coloc
+MIF,Breast cancer,ieu-a-1126,265,117.61,82.46,39.2,282.25,0.0,0.8522,0.0,0.0177,0.1301,No_Coloc
+S1PR3,Colorectal cancer,ieu-a-966,430,194.66,185.45,39.68,668.41,0.0,0.9365,0.0,0.0105,0.0531,No_Coloc
+PTGS2,Squamous cell lung cancer,ieu-a-989,493,260.28,164.13,39.4,856.57,0.0,0.9425,0.0,0.0106,0.0469,No_Coloc
+PTGS2,Ovarian cancer,ieu-a-1120,493,260.08,163.3,39.4,856.57,0.0,0.9423,0.0,0.0112,0.0465,No_Coloc
+PTGS2,Prostate cancer,ieu-a-963,132,224.5,136.84,40.67,856.57,0.0,0.9614,0.0,0.0047,0.0339,No_Coloc
+MIF,Prostate cancer,ieu-a-963,67,141.79,144.93,39.37,276.29,0.0,0.9658,0.0,0.002,0.0322,No_Coloc
+PTGS2,ER+ Breast cancer,ieu-a-1127,492,260.22,163.27,39.4,856.57,0.0,0.966,0.0,0.0062,0.0278,No_Coloc
+PTGS2,Colorectal cancer,ieu-a-966,485,258.98,163.08,39.4,856.57,0.0,0.9605,0.0,0.0119,0.0277,No_Coloc
+MIF,Lung cancer,ieu-a-960,268,118.74,84.23,39.2,333.32,0.0,0.971,0.0,0.0052,0.0238,No_Coloc
+PTGS2,Lung cancer,ieu-a-960,491,260.92,164.13,39.4,856.57,0.0,0.9721,0.0,0.0071,0.0208,No_Coloc
+PTGS2,Breast cancer,ieu-a-1126,492,260.22,163.27,39.4,856.57,0.0,0.9767,0.0,0.0062,0.0171,No_Coloc
+MIF,Squamous cell lung cancer,ieu-a-989,264,117.89,82.98,39.2,282.25,0.0,0.7533,0.0,0.2328,0.0139,No_Coloc
+MIF,ER+ Breast cancer,ieu-a-1127,265,117.61,82.46,39.2,282.25,0.0,0.9788,0.0,0.0075,0.0137,No_Coloc
+S1PR3,Prostate cancer,ieu-a-963,128,210.17,185.97,39.68,611.52,0.0,0.9849,0.0,0.0019,0.0132,No_Coloc
+NFKB1,Squamous cell lung cancer,ieu-a-989,344,173.94,165.84,40.21,496.43,0.0,0.8079,0.0,0.1795,0.0126,No_Coloc
+MGLL,Prostate cancer,ieu-a-963,10,100.19,89.86,39.32,280.45,0.0,0.9886,0.0,0.0002,0.0112,No_Coloc
+MGLL,Colorectal cancer,ieu-a-966,24,72.54,49.19,39.32,280.45,0.0,0.9874,0.0,0.0018,0.0109,No_Coloc
+NFKB1,Prostate cancer,ieu-a-963,136,194.79,193.0,42.26,495.18,0.0,0.9877,0.0,0.0017,0.0107,No_Coloc
+MIF,Ovarian cancer,ieu-a-1120,265,117.61,82.46,39.2,282.25,0.0,0.9842,0.0,0.0052,0.0106,No_Coloc
+MGLL,Squamous cell lung cancer,ieu-a-989,30,70.73,54.3,39.32,280.45,0.0,0.9889,0.0,0.0008,0.0103,No_Coloc
+S1PR3,Squamous cell lung cancer,ieu-a-989,438,197.76,186.15,39.68,668.41,0.0,0.983,0.0,0.0075,0.0095,No_Coloc
+NFKB1,Ovarian cancer,ieu-a-1120,344,173.94,165.84,40.21,496.43,0.0,0.9875,0.0,0.0053,0.0072,No_Coloc
+MGLL,Lung cancer,ieu-a-960,30,70.73,54.3,39.32,280.45,0.0,0.9929,0.0,0.0003,0.0067,No_Coloc
+S1PR3,Ovarian cancer,ieu-a-1120,436,198.21,186.18,39.68,668.41,0.0,0.778,0.0,0.2167,0.0053,No_Coloc
+NFKB1,Lung cancer,ieu-a-960,346,173.38,165.68,40.21,496.43,0.0,0.9873,0.0,0.0075,0.0052,No_Coloc
+S1PR3,Lung cancer,ieu-a-960,448,195.75,185.75,39.68,668.41,0.0,0.9901,0.0,0.0048,0.005,No_Coloc
+MGLL,Breast cancer,ieu-a-1126,30,70.73,54.3,39.32,280.45,0.0,0.9952,0.0,0.0003,0.0045,No_Coloc
+MGLL,ER+ Breast cancer,ieu-a-1127,30,70.73,54.3,39.32,280.45,0.0,0.9947,0.0,0.0008,0.0045,No_Coloc
+S1PR3,ER+ Breast cancer,ieu-a-1127,437,197.91,186.18,39.68,668.41,0.0,0.979,0.0,0.0169,0.0042,No_Coloc
+NFKB1,ER+ Breast cancer,ieu-a-1127,344,173.94,165.84,40.21,496.43,0.0,0.9893,0.0,0.0066,0.0041,No_Coloc
+NFKB1,Breast cancer,ieu-a-1126,344,173.94,165.84,40.21,496.43,0.0,0.9941,0.0,0.0023,0.0036,No_Coloc
+S1PR3,Breast cancer,ieu-a-1126,437,197.91,186.18,39.68,668.41,0.0,0.9882,0.0,0.0085,0.0032,No_Coloc

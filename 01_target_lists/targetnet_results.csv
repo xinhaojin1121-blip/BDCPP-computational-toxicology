@@ -1,0 +1,81 @@
+UniProt_ID,Protein_Name,Probability,Category,Notes
+P35218,Carbonic anhydrase 5A mitochondrial,1.0,Metabolic enzyme,
+O43570,Carbonic anhydrase 12,1.0,Metabolic enzyme,Cancer-related
+Q9ULX7,Carbonic anhydrase 14,1.0,Metabolic enzyme,
+P29477,Nitric oxide synthase inducible,1.0,Enzyme,Inflammation
+P29474,Nitric oxide synthase endothelial,1.0,Enzyme,Cardiovascular
+Q16790,Carbonic anhydrase 9,1.0,Metabolic enzyme,Cancer-related
+Q99500,Sphingosine 1-phosphate receptor 3,1.0,GPCR,Cancer/metastasis
+P14174,Macrophage migration inhibitory factor,1.0,Cytokine,Inflammation
+Q04609,Glutamate carboxypeptidase 2,1.0,Enzyme,Neurological
+P04058,Acetylcholinesterase,1.0,Enzyme,Neurotoxicity - HIGH CONFIDENCE
+Q9H228,Sphingosine 1-phosphate receptor 5,1.0,GPCR,Cancer/metastasis
+P23141,Liver carboxylesterase 1,1.0,Enzyme,Metabolism
+P31941,DNA dC->dU-editing enzyme APOBEC-3A,1.0,Enzyme,DNA editing
+P08173,Muscarinic acetylcholine receptor M4,1.0,GPCR,Neurological
+O95136,Sphingosine 1-phosphate receptor 2,1.0,GPCR,Cancer/metastasis
+P15144,Aminopeptidase N,1.0,Enzyme,Cancer-related
+O00748,Cocaine esterase,1.0,Enzyme,Drug metabolism
+P43166,Carbonic anhydrase 7,1.0,Metabolic enzyme,
+P14324,Farnesyl pyrophosphate synthase,1.0,Enzyme,Cholesterol synthesis
+Q99685,Monoglyceride lipase,1.0,Enzyme,Lipid metabolism
+Q14833,Metabotropic glutamate receptor 4,1.0,GPCR,Neurological
+P30305,M-phase inducer phosphatase 2,1.0,Phosphatase,Cell cycle
+Q9Y2D0,Carbonic anhydrase 5B mitochondrial,1.0,Metabolic enzyme,
+P22748,Carbonic anhydrase 4,1.0,Metabolic enzyme,
+P23280,Carbonic anhydrase 6,1.0,Metabolic enzyme,
+P05186,Alkaline phosphatase tissue-nonspecific,1.0,Enzyme,Bone/liver
+O95977,Sphingosine 1-phosphate receptor 4,1.0,GPCR,Immune response
+Q9NR96,Toll-like receptor 9,1.0,Receptor,Innate immunity
+P16050,Arachidonate 15-lipoxygenase,0.999,Enzyme,Inflammation
+Q16548,Bcl-2-related protein A1,0.999,Apoptosis regulator,Anti-apoptotic
+P22086,Alpha-2C adrenergic receptor,0.999,GPCR,Neurological
+P43681,Neuronal acetylcholine receptor subunit alpha-4,0.999,Ion channel,Neurological
+P55211,Caspase-9,0.998,Protease,Apoptosis execution
+Q8N1Q1,Carbonic anhydrase 13,0.998,Metabolic enzyme,
+O42713,Polyphenol oxidase 2,0.997,Enzyme,
+P47900,P2Y purinoceptor 1,0.996,GPCR,Platelet activation
+Q9HC16,DNA dC->dU-editing enzyme APOBEC-3G,0.996,Enzyme,Antiviral
+Q05469,Hormone-sensitive lipase,0.996,Enzyme,Lipid metabolism
+P51452,Dual specificity protein phosphatase 3,0.995,Phosphatase,Cell signaling
+P07943,Aldose reductase,0.995,Enzyme,Diabetes/oxidative stress
+P24468,COUP transcription factor 2,0.988,Transcription factor,Development
+P28566,5-hydroxytryptamine receptor 1E,0.984,GPCR,Neurological
+P08482,Muscarinic acetylcholine receptor M1,0.984,GPCR,Neurological
+Q9HC97,G-protein coupled receptor 35,0.982,GPCR,Immune modulation
+P00915,Carbonic anhydrase 1,0.979,Metabolic enzyme,
+O43353,Receptor-interacting serine/threonine-protein kinase 2,0.977,Kinase,Necroptosis
+Q96EB6,NAD-dependent protein deacetylase sirtuin-1,0.966,Deacetylase,Metabolism
+P21453,Sphingosine 1-phosphate receptor 1,0.964,GPCR,Cancer/metastasis
+P35869,Aryl hydrocarbon receptor,0.964,Receptor,Xenobiotic response
+Q6V1X1,Dipeptidyl peptidase 8,0.951,Protease,Immune regulation
+P00918,Carbonic anhydrase 2,0.947,Metabolic enzyme,
+P29476,Nitric oxide synthase brain,0.944,Enzyme,Neurological
+P56524,Histone deacetylase 4,0.922,Deacetylase,Epigenetic regulation
+P09483,Neuronal acetylcholine receptor subunit alpha-4,0.918,Ion channel,Neurological
+P08912,Muscarinic acetylcholine receptor M5,0.908,GPCR,Neurological
+P11511,Aromatase,0.9,Enzyme,Estrogen synthesis - ENDOCRINE
+P07478,Trypsin-2,0.88,Protease,Digestion
+P08909,5-hydroxytryptamine receptor 2C,0.877,GPCR,Neurological
+P08575,Receptor-type tyrosine-protein phosphatase C,0.851,Phosphatase,Immune cell marker
+Q07820,Induced myeloid leukemia cell differentiation protein Mcl-1,0.843,Apoptosis regulator,Anti-apoptotic - CANCER
+Q02769,Squalene synthase,0.828,Enzyme,Cholesterol synthesis
+P29475,Nitric oxide synthase brain,0.821,Enzyme,Neurological
+P18089,Alpha-2B adrenergic receptor,0.818,GPCR,Neurological
+Q9UHL4,Dipeptidyl peptidase 2,0.811,Protease,T-cell activation
+Q9Y5X4,Photoreceptor-specific nuclear receptor,0.808,Nuclear receptor,Retinal development
+P10980,Muscarinic acetylcholine receptor M2,0.799,GPCR,Neurological
+P35398,Nuclear receptor ROR-alpha,0.76,Nuclear receptor,Circadian rhythm
+O95180,Voltage-dependent T-type calcium channel subunit alpha-1H,0.747,Ion channel,Neurological
+P10828,Thyroid hormone receptor beta,0.729,Nuclear receptor,Endocrine - THYROID
+P21396,Amine oxidase flavin-containing A,0.723,Enzyme,Neurotransmitter metabolism
+P63001,Ras-related C3 botulinum toxin substrate 1,0.718,GTPase,Cell signaling
+P42262,Glutamate receptor 2,0.711,Ion channel,Neurological - EXCITOTOXICITY
+Q14416,Metabotropic glutamate receptor 2,0.663,GPCR,Neurological
+Q9GZU7,Carboxy-terminal domain RNA polymerase II phosphatase 1,0.636,Phosphatase,Transcription
+P11086,Phenylethanolamine N-methyltransferase,0.565,Enzyme,Catecholamine synthesis
+Q9UBN7,Histone deacetylase 6,0.549,Deacetylase,Epigenetic regulation
+Q8TDS4,Hydroxycarboxylic acid receptor 2,0.532,GPCR,Metabolism
+Q92769,Histone deacetylase 2,0.521,Deacetylase,Epigenetic regulation
+P03372,Estrogen receptor,0.003,Nuclear receptor,ENDOCRINE - Low confidence in TargetNet
+P10275,Androgen receptor,0.001,Nuclear receptor,ENDOCRINE - Low confidence in TargetNet

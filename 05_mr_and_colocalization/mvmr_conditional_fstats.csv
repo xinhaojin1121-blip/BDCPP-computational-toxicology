@@ -1,0 +1,36 @@
+Cancer,Gene,n_Core_Genes_in_Panel,nSNPs_Gene,nSNPs_Shared_with_Other_Core,Univariable_Mean_F,SW_Conditional_F
+Breast cancer,PTGS2,5,492,0,260.22,262.35
+Breast cancer,S1PR3,5,437,0,197.91,199.74
+Breast cancer,NFKB1,5,344,0,173.94,175.98
+Breast cancer,MIF,5,265,0,117.61,119.41
+Breast cancer,MGLL,5,30,0,70.73,81.61
+Colorectal cancer,PTGS2,5,485,0,258.98,261.13
+Colorectal cancer,S1PR3,5,430,0,194.66,196.49
+Colorectal cancer,MIF,5,111,0,143.09,148.44
+Colorectal cancer,MGLL,5,24,0,72.54,87.04
+Colorectal cancer,NFKB1,5,64,0,64.63,68.94
+ER+ Breast cancer,PTGS2,5,492,0,260.22,262.35
+ER+ Breast cancer,S1PR3,5,437,0,197.91,199.74
+ER+ Breast cancer,NFKB1,5,344,0,173.94,175.98
+ER+ Breast cancer,MIF,5,265,0,117.61,119.41
+ER+ Breast cancer,MGLL,5,30,0,70.73,81.61
+Lung cancer,PTGS2,5,491,0,260.92,263.06
+Lung cancer,S1PR3,5,448,0,195.75,197.51
+Lung cancer,NFKB1,5,346,0,173.38,175.41
+Lung cancer,MIF,5,268,0,118.74,120.54
+Lung cancer,MGLL,5,30,0,70.73,81.61
+Ovarian cancer,PTGS2,5,493,0,260.08,262.21
+Ovarian cancer,S1PR3,5,436,0,198.21,200.04
+Ovarian cancer,NFKB1,5,344,0,173.94,175.98
+Ovarian cancer,MIF,5,265,0,117.61,119.41
+Ovarian cancer,MGLL,5,30,0,70.73,81.61
+Prostate cancer,PTGS2,5,132,0,224.5,231.51
+Prostate cancer,S1PR3,5,128,0,210.17,216.95
+Prostate cancer,NFKB1,5,136,0,194.79,200.69
+Prostate cancer,MGLL,5,10,0,100.19,166.98
+Prostate cancer,MIF,5,67,0,141.79,150.79
+Squamous cell lung cancer,PTGS2,5,493,0,260.28,262.41
+Squamous cell lung cancer,S1PR3,5,438,0,197.76,199.58
+Squamous cell lung cancer,NFKB1,5,344,0,173.94,175.98
+Squamous cell lung cancer,MIF,5,264,0,117.89,119.7
+Squamous cell lung cancer,MGLL,5,30,0,70.73,81.61
