@@ -1,0 +1,8 @@
+Model,n,Beta,CI_low,CI_high,SE,P
+Primary_svyglm_raw_URDACT_no_Cr,1444,5.0341,-11.9967,22.065,7.2023,0.5071
+Sens_svyglm_raw_URDACT_plus_lnCr,1444,13.9863,-11.0553,39.0279,10.234,0.2207
+Sens_svyglm_lnURDACT_no_Cr,1444,0.0836,-0.0107,0.178,0.0399,0.0743
+Sens_svyglm_lnURDACT_equiv_lnURXUMA_plus_lnCr,1444,0.1379,0.015,0.2608,0.0502,0.0335
+Sens_svyglm_eGFR_ge60_lnURDACT_no_Cr,1317,0.0417,-0.0496,0.133,0.0386,0.3158
+Sens_svyglm_eGFR_ge60_lnURDACT_equiv_lnURXUMA_plus_lnCr,1317,0.0815,-0.0463,0.2093,0.0522,0.1698
+Trend_svyglm_2011_2018_4_nonoverlapping_cycles_lnBDCPP,9574,0.1334,0.0794,0.1874,0.0275,9.06e-06

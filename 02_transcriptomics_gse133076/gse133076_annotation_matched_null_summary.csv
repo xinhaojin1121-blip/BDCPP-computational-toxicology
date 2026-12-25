@@ -1,0 +1,3 @@
+Contrast,M_universe,n_pool,N_upDEG,k_overlap,Hypergeom_P,Obs_ES_pos,SizeNull_ES_mean,SizeNull_ES_sd,SizeNull_P,AnnotNull_ES_mean,AnnotNull_ES_sd,AnnotNull_ES_P,AnnotNull_Ov_mean,AnnotNull_Ov_sd,AnnotNull_Ov_P
+TDCIPP_vs_DMSO,11776,100,180,5,0.0185,0.2838,0.1734,0.0612,0.038,0.2336,0.0638,0.2228,2.19,1.46,0.0639
+TDCIPP_DOX_vs_DOX,11776,100,636,11,0.0188,0.4174,0.1297,0.0539,0.001,0.2043,0.0564,0.001,7.31,2.52,0.1059
