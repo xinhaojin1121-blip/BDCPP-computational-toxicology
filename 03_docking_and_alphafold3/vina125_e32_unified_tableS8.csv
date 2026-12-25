@@ -1,0 +1,63 @@
+Group,Protein,Structure,Ligand,Vina_kcal_mol,Center_x,Center_y,Center_z
+Core_Target,PTGS2,5F1A,BDCPP_neutral,-5.593,40.97,13.46,222.48
+Core_Target,PTGS2,5F1A,BDCPP_anion,-5.324,40.97,13.46,222.48
+Core_Target,PTGS2,5F1A,TDCPP_parent,-5.446,40.97,13.46,222.48
+Core_Target,PTGS2,5F1A,DPHP_anion,-7.095,40.97,13.46,222.48
+Core_Target,PTGS2,5F1A,BCEP_anion,-5.099,40.97,13.46,222.48
+Core_Target,BCL2,1G5M,BDCPP_neutral,-4.635,-2.72,5.73,10.78
+Core_Target,BCL2,1G5M,BDCPP_anion,-4.808,-2.72,5.73,10.78
+Core_Target,BCL2,1G5M,TDCPP_parent,-4.796,-2.72,5.73,10.78
+Core_Target,BCL2,1G5M,DPHP_anion,-6.223,-2.72,5.73,10.78
+Core_Target,BCL2,1G5M,BCEP_anion,-4.573,-2.72,5.73,10.78
+Core_Target,ALOX5,3O8Y,BDCPP_neutral,-4.445,2.69,45.7,10.65
+Core_Target,ALOX5,3O8Y,BDCPP_anion,-4.697,2.69,45.7,10.65
+Core_Target,ALOX5,3O8Y,TDCPP_parent,-4.921,2.69,45.7,10.65
+Core_Target,ALOX5,3O8Y,DPHP_anion,-6.422,2.69,45.7,10.65
+Core_Target,ALOX5,3O8Y,BCEP_anion,-4.425,2.69,45.7,10.65
+Core_Target,CASP9,1JXQ,BDCPP_neutral,-5.393,9.79,41.78,21.39
+Core_Target,CASP9,1JXQ,BDCPP_anion,-5.456,9.79,41.78,21.39
+Core_Target,CASP9,1JXQ,TDCPP_parent,-5.685,9.79,41.78,21.39
+Core_Target,CASP9,1JXQ,DPHP_anion,-7.442,9.79,41.78,21.39
+Core_Target,CASP9,1JXQ,BCEP_anion,-4.619,9.79,41.78,21.39
+Core_Target,ESR1,3ERT,BDCPP_neutral,-4.261,26.68,17.53,20.64
+Core_Target,ESR1,3ERT,BDCPP_anion,-4.167,26.68,17.53,20.64
+Core_Target,ESR1,3ERT,TDCPP_parent,-4.387,26.68,17.53,20.64
+Core_Target,ESR1,3ERT,DPHP_anion,-5.325,26.68,17.53,20.64
+Core_Target,ESR1,3ERT,BCEP_anion,-3.756,26.68,17.53,20.64
+Core_Target,NFKBIA,1IKN,BDCPP_neutral,-5.865,44.33,32.93,33.41
+Core_Target,NFKBIA,1IKN,BDCPP_anion,-5.792,44.33,32.93,33.41
+Core_Target,NFKBIA,1IKN,TDCPP_parent,-5.535,44.33,32.93,33.41
+Core_Target,NFKBIA,1IKN,DPHP_anion,-6.794,44.33,32.93,33.41
+Core_Target,NFKBIA,1IKN,BCEP_anion,-4.999,44.33,32.93,33.41
+Core_Target,SIRT1,4I5I,BDCPP_neutral,-4.752,14.42,-21.06,28.22
+Core_Target,SIRT1,4I5I,BDCPP_anion,-4.804,14.42,-21.06,28.22
+Core_Target,SIRT1,4I5I,TDCPP_parent,-4.381,14.42,-21.06,28.22
+Core_Target,SIRT1,4I5I,DPHP_anion,-6.497,14.42,-21.06,28.22
+Core_Target,SIRT1,4I5I,BCEP_anion,-4.603,14.42,-21.06,28.22
+Core_Target,S1PR3,3V2Y,BDCPP_neutral,-5.436,20.6,20.13,23.77
+Core_Target,S1PR3,3V2Y,BDCPP_anion,-5.12,20.6,20.13,23.77
+Core_Target,S1PR3,3V2Y,TDCPP_parent,-5.033,20.6,20.13,23.77
+Core_Target,S1PR3,3V2Y,DPHP_anion,-7.304,20.6,20.13,23.77
+Core_Target,S1PR3,3V2Y,BCEP_anion,-4.333,20.6,20.13,23.77
+Core_Target,ABL1,2HZ0,BDCPP_neutral,-5.148,18.03,78.56,45.95
+Core_Target,ABL1,2HZ0,BDCPP_anion,-5.316,18.03,78.56,45.95
+Core_Target,ABL1,2HZ0,TDCPP_parent,-5.041,18.03,78.56,45.95
+Core_Target,ABL1,2HZ0,DPHP_anion,-6.798,18.03,78.56,45.95
+Core_Target,ABL1,2HZ0,BCEP_anion,-4.831,18.03,78.56,45.95
+Core_Target,MIF,MIF,BDCPP_neutral,-4.643,27.69,-30.18,51.8
+Core_Target,MIF,MIF,BDCPP_anion,-4.511,27.69,-30.18,51.8
+Core_Target,MIF,MIF,TDCPP_parent,-5.229,27.69,-30.18,51.8
+Core_Target,MIF,MIF,DPHP_anion,-6.426,27.69,-30.18,51.8
+Core_Target,MIF,MIF,BCEP_anion,-3.796,27.69,-30.18,51.8
+Decoy_Protein,1EMA (GFP),1EMA,BDCPP_neutral,-5.488,25.37,28.75,38.89
+Decoy_Protein,1EMA (GFP),1EMA,BDCPP_anion,-5.397,25.37,28.75,38.89
+Decoy_Protein,1HRC (Cytochrome c),1HRC,BDCPP_neutral,-5.726,46.81,23.04,5.46
+Decoy_Protein,1HRC (Cytochrome c),1HRC,BDCPP_anion,-5.514,46.81,23.04,5.46
+Decoy_Protein,1LYZ (Lysozyme),1LYZ,BDCPP_neutral,-4.732,0.41,18.69,20.9
+Decoy_Protein,1LYZ (Lysozyme),1LYZ,BDCPP_anion,-4.457,0.41,18.69,20.9
+Decoy_Protein,1MBN (Myoglobin),1MBN,BDCPP_neutral,-5.355,13.78,20.77,7.91
+Decoy_Protein,1MBN (Myoglobin),1MBN,BDCPP_anion,-5.213,13.78,20.77,7.91
+Decoy_Protein,1UBQ (Ubiquitin),1UBQ,BDCPP_neutral,-4.246,30.26,28.77,15.43
+Decoy_Protein,1UBQ (Ubiquitin),1UBQ,BDCPP_anion,-3.865,30.26,28.77,15.43
+Decoy_Protein,7RSA (RNase A),7RSA,BDCPP_neutral,-4.903,29.21,16.53,12.81
+Decoy_Protein,7RSA (RNase A),7RSA,BDCPP_anion,-4.738,29.21,16.53,12.81
